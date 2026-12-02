@@ -1,0 +1,782 @@
+[
+  {
+    "area": "EVIL_BOB_ISLAND",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "REVENANT_CAVES",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "RANDOM_EVENT_GRAVEDIGGER",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "BLACK_CAVES",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "FROZEN_WASTE_PLATEAU",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "Lucien's Base Environment",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "WILDERNESS_HIGH",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "WILDERNESS_LOW",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "WILDERNESS_MID",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "Daimon's Crater - Bounty Hunter",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "VARROCK_MUSEUM_BASEMENT",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "STRONGHOLD_OF_SECURITY_FAMINE",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "STRONGHOLD_OF_SECURITY_PESTILENCE",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "TOLNA_DUNGEON_ANGER",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "TOLNA_DUNGEON_FEAR",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "TOLNA_DUNGEON_CONFUSION",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "DORGESHKAAN",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "THE_INFERNO",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "TZHAAR",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "HALLOWED_SEPULCHRE_LOBBY",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "HALLOWED_SEPULCHRE_FLOOR_1",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "HALLOWED_SEPULCHRE_FLOOR_2",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "HALLOWED_SEPULCHRE_FLOOR_3",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "HALLOWED_SEPULCHRE_FLOOR_4",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "HALLOWED_SEPULCHRE_FLOOR_5",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "VER_SINHAZA_TRANSITION",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "VER_SINHAZA",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "TOB_ROOM_VAULT",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "THEATRE_OF_BLOOD",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "TOA_ENTRANCE_LOBBY",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "TOA_FINAL_BOSS_PHASE_2",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "TOMBS_OF_AMASCUT",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "BARROWS",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "DARKMEYER",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "MEIYERDITCH",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "MORYTANIA",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "LUMBRIDGE_CASTLE_BASEMENT",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "GOBLIN_MAZE",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "LUMBRIDGE_SWAMP_CAVES",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "DRAYNOR_MANOR",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "DRAYNOR_MANOR_FOREST",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "KILLERWATT_PLANE",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "MISTHALIN_MYSTERY_MANOR_REGION",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "MOTHERLODE_MINE",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "GAMES_ROOM",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "SOUL_WARS_RED_BASE",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "SMOKE_DEVIL_DUNGEON",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "KHARIDIAN_DESERT_DEEP",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "KHARIDIAN_DESERT_MID",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "KHARIDIAN_DESERT",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "DESERT_TREASURE_PYRAMID",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "PYRAMID_PLUNDER",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "SOPHANEM_TEMPLE_BANK",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "SCARAB_LAIR_TEMPLE",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "KALPHITE_LAIR",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "ESSENCE_MINE",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "ICE_QUEENS_DUNGEON",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "RELLEKKA_HUNTER_REGION",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "RELLEKKA_HUNTER_ICEBERG",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "GIELINOR_SNOWY_NORTHERN_REGION",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "ICEBERG",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "MOUNTAIN_CAMP_ENTRY_PATH",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "MOUNTAIN_CAMP",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "FREMENNIK_PROVINCE",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "RELLEKKA_COLD_WATER",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "JATIZSO",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "FREMENNIK_ISLES_FAR_NORTH",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "FREMENNIK_ISLES_NORTH",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "LIGHTHOUSE_DUNGEON",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "WATERBIRTH_ISLAND",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "ISLAND_OF_STONE",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "PENGUIN_BASE",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "KARAMJA_VOLCANO_DUNGEON",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "BRIMHAVEN_AGILITY_ARENA",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "UNGAEL",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "GOD_WARS_DUNGEON",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "TAR_SWAMP",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "SOTE_LLETYA_MOSTLY_DONE_BURNING",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "SOTE_LLETYA_ON_FIRE",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "BACKWATER_AND_BREAKBONE_STRAIT",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "POISON_WASTE",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "TIRANNWN_MAINLAND",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "PRIFDDINAS",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "SOTE_GRAND_LIBRARY",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "SOTE_FRAGMENT_OF_SEREN_ARENA",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "NIGHTMARE_ZONE_AND_KING_BLACK_DRAGON",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "CASTLE_WARS_UNDERGROUND",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "LMS_ARENA_WILD_VARROCK",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "KARUULM_SLAYER_DUNGEON",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "KOUREND_CATACOMBS",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "KEBOS_LOWLANDS_SWAMP",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "BLOOD_ALTAR",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "ZEAH_SNOWY_NORTHERN_REGION",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "WINTERTODT_ARENA",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "ARCEUUS",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "LOVAKENGJ",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "BATTLEFRONT_LIZARDMAN_CANYON_SHAMANS",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "THE_STRANGLEWOOD",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "THE_STRANGLEWOOD_QUEST_UNDERGROUND_AREAS",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "JUDGE_OF_YAMA_BOSS",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "ZANARIS",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "THE_GAUNTLET_NORMAL",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "THE_GAUNTLET_CORRUPTED",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "THE_GAUNTLET_LOBBY",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "CAMDOZAAL",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "TEMPOROSS_COVE",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "THE_STORM_TEMPOR_EDGE",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "THE_STORM_TEMPOR",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "TEMPLE_OF_THE_EYE",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "CHAMBERS_OF_XERIC",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "MOGRE_CAMP",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "HARMONY_ISLAND_UNDERWATER_TUNNEL",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "FOSSIL_ISLAND_UNDERWATER_AREA",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "CORAL_NURSERY",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "RED_REEF_UNDERWATER",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "COSMIC_ALTAR",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "TRUE_BLOOD_ALTAR",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "TARNS_LAIR",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "ICY_UNDERGROUND_DARK",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "ICY_UNDERGROUND_BRIGHT",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "ASGARNIA_ICE_DUNGEON_SNOWY",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "GOBLIN_VILLAGE_COOKS_CHAMBER",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "TEARS_OF_GUTHIX",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "BURGH_DE_ROTT_BASEMENT",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "KEEP_LE_FAYE_JAIL",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "LASSAR_UNDERCITY_NORMAL",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "LASSAR_UNDERCITY_SHADOW_REALM",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "ABYSSAL_AREAS",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "DEFENDER_OF_VARROCK_CASTLE_UNDER_ATTACK",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "MIND_ALTAR",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "EARTH_ALTAR",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "FIRE_ALTAR",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "BODY_ALTAR",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "Hueycoatl Arena",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "VARLAMORE_SNOWY_MOUNTAINS_UPPER",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "VARLAMORE_SNOWY_MOUNTAINS_LOWER",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "WHITE_WOLF_MOUNTAIN_ENVIRONMENT",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "ENCHANTED_VALLEY",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "AUBURNVALE",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "FISHING_TRAWLER_SUNK",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "FISHING_TRAWLER",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "PURO_PURO",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "RANDOM_EVENT_PRISON_PETE",
+    "underground": true,
+    "black": true
+  },
+  {
+    "area": "GRIMSTONE",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "MM2_AIRSHIP_PLATFORM",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "VAMPYRIUM_SMALL_FOREST_INSTANCE",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "VAMPYRIUM_LARGE_FOREST_INSTANCE",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "MAGGOT_KING_ARENA",
+    "underground": true,
+    "black": false
+  },
+  {
+    "area": "VAMPYRIUM_CASTLE_DRAKAN_ROOF",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "VAMPYRIUM",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "PLAYER_OWNED_HOUSE_WILDY",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "PLAYER_OWNED_HOUSE_FREM",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "PLAYER_OWNED_HOUSE_MORY",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "PLAYER_OWNED_HOUSE_DEATH",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "PLAYER_OWNED_HOUSE_SNOWY",
+    "underground": false,
+    "black": false
+  },
+  {
+    "area": "WYRMSCRAIG",
+    "underground": false,
+    "black": false
+  }
+]
