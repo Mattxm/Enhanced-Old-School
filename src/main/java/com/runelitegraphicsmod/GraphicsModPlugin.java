@@ -119,7 +119,6 @@ import org.lwjgl.system.Configuration;
 	internalName = "enhanced-old-school",
 	tags = {"fog", "draw distance"},
 	conflicts = {"GPU", "117 HD"},
-	enabledByDefault = false,
 	loadInSafeMode = false
 )
 @Slf4j
